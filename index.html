@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cherry & Lavender is a neighbourhood barbershop in Portland's Alberta Arts District. Sharp cuts, classic shaves and a warm chair since 2013."
+    />
+    <title>Cherry &amp; Lavender — Barbershop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..500&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#services">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Cherry and Lavender, home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <circle cx="9" cy="23" r="4.5" />
+              <circle cx="23" cy="23" r="4.5" />
+              <path d="M12 19.5 25 4M20 19.5 7 4" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Cherry <em>&amp;</em> Lavender</strong>
+            <small>Barbershop · Portland</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#story">The shop</a>
+          <a href="#barbers">Barbers</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#visit">Visit</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn--cherry btn--sm nav-cta" href="#visit">Book a chair</a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Est. 2013 · Alberta Arts District</p>
+            <h1>Sharp cuts,<br /><em>soft edges.</em></h1>
+            <p class="lede">
+              A neighbourhood barbershop where the clippers are precise, the towels are hot, and
+              nobody rushes your chair. Cuts for every head of hair — and a little lavender at the
+              end of it.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--cherry" href="#visit">
+                Book a chair
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a class="btn btn--ghost" href="#services">See the price list</a>
+            </div>
+            <ul class="hero-meta">
+              <li><strong>4.9</strong><span>312 reviews</span></li>
+              <li><strong>7 days</strong><span>Open every week</span></li>
+              <li><strong>Walk&#8209;ins</strong><span>Always welcome</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <img src="/images/hero.jpg" alt="Three leather barber chairs in a row inside Cherry &amp; Lavender" width="900" height="1200" />
+            </div>
+            <div class="hero-seal" aria-hidden="true">
+              <svg viewBox="0 0 120 120">
+                <defs>
+                  <path id="sealPath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0" />
+                </defs>
+                <text>
+                  <textPath href="#sealPath" startOffset="0%">CUTS · SHAVES · GOOD COMPANY · SINCE 2013 ·</textPath>
+                </text>
+                <path d="M60 75c-8-6-14-11-14-19a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 8-6 13-14 19Z" fill="currentColor" />
+              </svg>
+            </div>
+            <div class="hero-note">
+              <span class="hero-note-label">Next open chair</span>
+              <span class="hero-note-time">Today, 3:40<small>pm</small></span>
+              <span class="hero-note-sub">Walk in or reserve</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Skin fades</span><span class="ticker-star">✳</span>
+          <span>Hot towel shaves</span><span class="ticker-star">✳</span>
+          <span>Beard sculpting</span><span class="ticker-star">✳</span>
+          <span>Scissor work</span><span class="ticker-star">✳</span>
+          <span>Kids' cuts</span><span class="ticker-star">✳</span>
+          <span>Lavender rinse</span><span class="ticker-star">✳</span>
+          <span>Skin fades</span><span class="ticker-star">✳</span>
+          <span>Hot towel shaves</span><span class="ticker-star">✳</span>
+          <span>Beard sculpting</span><span class="ticker-star">✳</span>
+          <span>Scissor work</span><span class="ticker-star">✳</span>
+          <span>Kids' cuts</span><span class="ticker-star">✳</span>
+          <span>Lavender rinse</span><span class="ticker-star">✳</span>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <section class="section services" id="services">
+        <div class="shell">
+          <div class="section-head">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>The price list</p>
+            <h2>Good hair, <em>honest prices.</em></h2>
+            <p class="section-intro">
+              Every service starts with a proper consultation and finishes with a hot towel and a
+              mirror you can actually see yourself in. Cash, card, or a firm handshake.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <ul class="price-list">
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>The Standard <span class="tag tag--pear">Most booked</span></h3>
+                  <p>Consult, cut, hot towel, style. The one that keeps the chair warm.</p>
+                </div>
+                <span class="price">$38</span>
+              </li>
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>Skin Fade</h3>
+                  <p>Clipper work taken all the way down, blended by hand and razor-edged.</p>
+                </div>
+                <span class="price">$44</span>
+              </li>
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>Scissor Cut</h3>
+                  <p>Longer shapes, softer edges, grown out on purpose. 45 unhurried minutes.</p>
+                </div>
+                <span class="price">$48</span>
+              </li>
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>Beard Sculpt</h3>
+                  <p>Shape, line, trim and oil, with a straight-razor finish on the cheeks.</p>
+                </div>
+                <span class="price">$26</span>
+              </li>
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>Hot Towel Shave</h3>
+                  <p>Steam, lather, brush, blade. Twenty minutes of not thinking about anything.</p>
+                </div>
+                <span class="price">$34</span>
+              </li>
+              <li class="price-item reveal">
+                <div class="price-main">
+                  <h3>Little Ones <span class="tag tag--lav">Under 12</span></h3>
+                  <p>Patience included. Stickers and a cherry lollipop on the way out.</p>
+                </div>
+                <span class="price">$24</span>
+              </li>
+            </ul>
+
+            <aside class="works-card reveal">
+              <p class="works-kicker">The whole afternoon</p>
+              <h3>The Cherry <em>&amp;</em> Lavender Works</h3>
+              <p class="works-copy">
+                Standard cut, beard sculpt, hot towel shave and a lavender scalp rinse. Add a coffee
+                and you may never leave.
+              </p>
+              <div class="works-price"><span>$92</span><s>$104</s></div>
+              <ul class="works-list">
+                <li>90 minutes, one chair</li>
+                <li>Take-home lavender tonic</li>
+                <li>Book ahead — two slots a day</li>
+              </ul>
+              <a class="btn btn--ink btn--full" href="#visit">Reserve the works</a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Story -->
+      <section class="section story" id="story">
+        <div class="shell story-grid">
+          <div class="story-visual reveal">
+            <img src="/images/barber.jpg" alt="A barber finishing a skin fade for a seated client" width="900" height="1125" loading="lazy" />
+            <div class="story-tape" aria-hidden="true">Cuts since '13</div>
+          </div>
+          <div class="story-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>The shop</p>
+            <h2>Twelve years of <em>good chairs.</em></h2>
+            <p>
+              We opened on a rainy Tuesday with two chairs, one radio and a borrowed kettle. The
+              pear-green wall was supposed to be temporary. Twelve years later it's the colour
+              people describe when they give directions.
+            </p>
+            <p>
+              We're a walk-in shop first and a reservation shop second. Come as you are, bring your
+              kid, bring your dad, bring the photo of the haircut you had in 2009. We'll tell you the
+              truth about whether it will work.
+            </p>
+            <ol class="story-points">
+              <li>
+                <span class="point-num">01</span>
+                <div>
+                  <h3>The consultation is free</h3>
+                  <p>Five minutes before the cape goes on. No surprise haircuts.</p>
+                </div>
+              </li>
+              <li>
+                <span class="point-num">02</span>
+                <div>
+                  <h3>Products we'd use ourselves</h3>
+                  <p>Small-batch pomades, tonics and balms — never anything that crunches.</p>
+                </div>
+              </li>
+              <li>
+                <span class="point-num">03</span>
+                <div>
+                  <h3>Everyone's welcome in the chair</h3>
+                  <p>All hair types, all ages, all of it. Flat rate, no upcharges for texture.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Barbers -->
+      <section class="section barbers" id="barbers">
+        <div class="shell">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span>The chairs</p>
+              <h2>Three barbers, <em>one standard.</em></h2>
+            </div>
+            <p class="section-intro">
+              Pick a barber or take whoever's free. Every one of them can do every cut on the list —
+              the difference is conversation.
+            </p>
+          </div>
+
+          <div class="barber-grid">
+            <article class="barber-card reveal">
+              <div class="barber-avatar barber-avatar--cherry" aria-hidden="true">
+                <span>MR</span>
+              </div>
+              <div class="barber-body">
+                <div class="barber-top">
+                  <h3>Mara Reyes</h3>
+                  <span class="barber-years">Since 2013</span>
+                </div>
+                <p class="barber-role">Owner · Scissor work</p>
+                <p class="barber-bio">
+                  Trained in Lisbon, obsessive about cowlicks and fringes. Will talk you out of a
+                  bad idea, gently, twice.
+                </p>
+                <ul class="chip-row">
+                  <li>Scissor cuts</li>
+                  <li>Curly hair</li>
+                  <li>Fringes</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="barber-card reveal">
+              <div class="barber-avatar barber-avatar--pear" aria-hidden="true">
+                <span>JD</span>
+              </div>
+              <div class="barber-body">
+                <div class="barber-top">
+                  <h3>Jonah Dell</h3>
+                  <span class="barber-years">Since 2016</span>
+                </div>
+                <p class="barber-role">Skin fades · Line-ups</p>
+                <p class="barber-bio">
+                  Fast hands, sharper fades. Keeps a notebook of every repeat customer's guard
+                  numbers so you never have to remember.
+                </p>
+                <ul class="chip-row">
+                  <li>Skin fades</li>
+                  <li>Afro texture</li>
+                  <li>Line-ups</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="barber-card reveal">
+              <div class="barber-avatar barber-avatar--lav" aria-hidden="true">
+                <span>ET</span>
+              </div>
+              <div class="barber-body">
+                <div class="barber-top">
+                  <h3>Elias Tran</h3>
+                  <span class="barber-years">Since 2021</span>
+                </div>
+                <p class="barber-role">Shaves · Beard sculpting</p>
+                <p class="barber-bio">
+                  The straight-razor specialist. Makes a hot towel shave feel like a small holiday
+                  and keeps the playlist honest.
+                </p>
+                <ul class="chip-row">
+                  <li>Hot towel</li>
+                  <li>Beards</li>
+                  <li>Long hair</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section gallery" id="gallery">
+        <div class="shell">
+          <div class="section-head section-head--split">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span>Inside the shop</p>
+              <h2>The <em>pear-green</em> room.</h2>
+            </div>
+            <p class="section-intro">
+              Six chairs, one long mirror, a lot of coffee. Photographs by regulars who brought
+              their cameras in.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item--tall reveal">
+              <img src="/images/detail.jpg" alt="Amber tonic bottles and lavender on a shelf beside folded towels" width="1200" height="900" loading="lazy" />
+              <figcaption>House tonic, cut lavender, 4pm light</figcaption>
+            </figure>
+            <figure class="gallery-item reveal">
+              <img src="/images/tools.jpg" alt="Barber scissors, razor, comb and brush laid out on linen" width="1024" height="1024" loading="lazy" />
+              <figcaption>The tools, all of them sharp</figcaption>
+            </figure>
+            <figure class="gallery-item reveal">
+              <img src="/images/hero.jpg" alt="The row of barber chairs and mirrors inside the shop" width="900" height="1200" loading="lazy" />
+              <figcaption>Chair two, the good one</figcaption>
+            </figure>
+            <figure class="gallery-item gallery-item--wide reveal">
+              <img src="/images/barber.jpg" alt="A barber at work on a client's fade" width="900" height="1125" loading="lazy" />
+              <figcaption>Saturday, 11:20am</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="reviews">
+        <div class="shell">
+          <div class="reviews-head">
+            <p class="eyebrow eyebrow--light"><span class="eyebrow-dot"></span>Word of mouth</p>
+            <h2>4.9 out of five, <em>312 times.</em></h2>
+          </div>
+          <div class="review-grid">
+            <figure class="review reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “I brought in a photo from a film and walked out looking like a person with a
+                plan. Mara fixed a cowlick I'd been fighting since 2011.”
+              </blockquote>
+              <figcaption><strong>Theo B.</strong><span>Regular since 2019</span></figcaption>
+            </figure>
+            <figure class="review reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “First barbershop where my kid actually sits still. Lollipop, a little chatter,
+                a genuinely good cut. We're never going anywhere else.”
+              </blockquote>
+              <figcaption><strong>Priya N.</strong><span>Saturday regular</span></figcaption>
+            </figure>
+            <figure class="review reveal">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>
+                “The hot towel shave is the best twenty minutes of my month. Book the works, take
+                the afternoon, thank me later.”
+              </blockquote>
+              <figcaption><strong>Sam O.</strong><span>Every third Friday</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit -->
+      <section class="section visit" id="visit">
+        <div class="shell visit-grid">
+          <div class="visit-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Come in</p>
+            <h2>Find the <em>chair.</em></h2>
+            <p class="section-intro">
+              418 NE Alberta Street, between the record shop and the very good bakery. Walk-ins are
+              welcome all day; reservations open seven days out.
+            </p>
+
+            <div class="visit-details">
+              <div class="detail">
+                <span class="detail-label">Address</span>
+                <p>418 NE Alberta St<br />Portland, OR 97211</p>
+                <a class="text-link" href="https://maps.google.com/?q=418+NE+Alberta+St+Portland+OR" target="_blank" rel="noopener">Get directions ↗</a>
+              </div>
+              <div class="detail">
+                <span class="detail-label">Call or text</span>
+                <p><a href="tel:+15035550148">(503) 555-0148</a><br />hello@cherryandlavender.com</p>
+                <a class="text-link" href="tel:+15035550148">Call the shop</a>
+              </div>
+            </div>
+
+            <div class="hours">
+              <div class="hours-head">
+                <h3>Opening hours</h3>
+                <span class="open-pill" data-open-state>Checking…</span>
+              </div>
+              <ul class="hours-list" data-hours>
+                <li data-day="1"><span>Monday</span><span>Closed</span></li>
+                <li data-day="2"><span>Tuesday</span><span>10:00 — 19:00</span></li>
+                <li data-day="3"><span>Wednesday</span><span>10:00 — 19:00</span></li>
+                <li data-day="4"><span>Thursday</span><span>10:00 — 20:00</span></li>
+                <li data-day="5"><span>Friday</span><span>09:00 — 20:00</span></li>
+                <li data-day="6"><span>Saturday</span><span>09:00 — 18:00</span></li>
+                <li data-day="0"><span>Sunday</span><span>11:00 — 16:00</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <aside class="booking-card reveal">
+            <div class="booking-top">
+              <span class="booking-kicker">Reserve a chair</span>
+              <span class="booking-date" data-today>Today</span>
+            </div>
+            <h3>Pick a time. We'll handle the rest.</h3>
+            <ul class="slot-list" data-slots>
+              <li><button type="button" class="slot">10:20<span>Standard · 40 min</span></button></li>
+              <li><button type="button" class="slot">11:40<span>Skin fade · 45 min</span></button></li>
+              <li><button type="button" class="slot is-taken" disabled>13:00<span>Booked</span></button></li>
+              <li><button type="button" class="slot">15:40<span>Standard · 40 min</span></button></li>
+              <li><button type="button" class="slot">17:00<span>Hot towel shave · 20 min</span></button></li>
+            </ul>
+            <p class="booking-hint" data-booking-hint>Choose a time to hold it for 10 minutes.</p>
+            <a class="btn btn--cherry btn--full" href="tel:+15035550148" data-book-call>
+              Call to confirm
+            </a>
+            <p class="booking-fine">
+              Or just walk in — we keep two chairs free for same-day visits.
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <div class="footer-top">
+          <p class="footer-wordmark">Cherry <em>&amp;</em> Lavender</p>
+          <div class="footer-cols">
+            <div>
+              <span class="footer-label">Shop</span>
+              <a href="#services">Services</a>
+              <a href="#barbers">Barbers</a>
+              <a href="#gallery">Gallery</a>
+            </div>
+            <div>
+              <span class="footer-label">Visit</span>
+              <a href="#visit">Hours &amp; address</a>
+              <a href="tel:+15035550148">(503) 555-0148</a>
+              <a href="mailto:hello@cherryandlavender.com">Email us</a>
+            </div>
+            <div>
+              <span class="footer-label">Elsewhere</span>
+              <a href="#top">Instagram</a>
+              <a href="#top">Google reviews</a>
+              <a href="#top">Gift cards</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Cherry &amp; Lavender Barber Co.</span>
+          <span>418 NE Alberta St, Portland · Est. 2013</span>
+          <span class="footer-swatch" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
